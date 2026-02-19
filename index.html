@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Modern Auth UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="auth-container">
+
+    <div class="form-box">
+
+        <div class="toggle-buttons">
+            <button id="loginBtn" class="active" onclick="showLogin()">Login</button>
+            <button id="registerBtn" onclick="showRegister()">Register</button>
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form id="loginForm" class="form active-form">
+            <h2>Welcome Back 👋</h2>
+            <input type="email" id="loginEmail" placeholder="Email">
+            <div class="password-field">
+                <input type="password" id="loginPassword" placeholder="Password">
+                <span onclick="togglePassword('loginPassword')">👁</span>
+            </div>
+            <button type="button" onclick="login()">Login</button>
+            <p id="loginMessage"></p>
+        </form>
+
+        <!-- REGISTER FORM -->
+        <form id="registerForm" class="form">
+            <h2>Create Account 🚀</h2>
+            <input type="text" id="registerName" placeholder="Full Name">
+            <input type="email" id="registerEmail" placeholder="Email">
+            <div class="password-field">
+                <input type="password" id="registerPassword" placeholder="Password">
+                <span onclick="togglePassword('registerPassword')">👁</span>
+            </div>
+            <button type="button" onclick="register()">Register</button>
+            <p id="registerMessage"></p>
+        </form>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
